@@ -578,4 +578,4 @@ class: center, middle
 
 ### Resources
 
-- <a href="https://schh-commons.org/chatbot-examples" target="_blank">Chatbot Examples</a>
+- <a href="https://schh-commons.github.io/chatbot-examples" target="_blank">Chatbot Examples</a>

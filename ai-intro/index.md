@@ -304,7 +304,7 @@ background-image: url(images/default.png)
 .content[
 - Claude and Notebook LM provide good privacy by default, others have default policies that share some level of data unless opted out
 - A general rule-of-thumb: **if you wouldn’t paste it on a public website, don’t paste it into an AI chat unless you’ve turned off "model improvement."**
-- Refer to this document for details: [AI Tools - Privacy Policies Explained](https://www.schh-commons.org/chatbot-examples/static/pdfs/AI_Tools_-_Privacy_Policies_Explained.pdf)
+- Refer to this document for details: [AI Tools - Privacy Policies Explained](https://schh-commons.github.io/chatbot-examples/static/pdfs/AI_Tools_-_Privacy_Policies_Explained.pdf)
 ]
 
 ---
@@ -941,7 +941,7 @@ background-image: url(images/default.png)
 - If you’re curious, try things. Ask questions. Explore.
 - You don’t have to be technical to be part of this moment.
 
-Let’s take a look at <a href="https://www.schh-commons.org/chatbot-examples" target="_blank">some examples...</a>
+Let’s take a look at <a href="https://schh-commons.github.io/chatbot-examples" target="_blank">some examples...</a>
 ]
 
 ???
