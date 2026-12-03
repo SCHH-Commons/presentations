@@ -1,5 +1,6 @@
 ---
 title: SCHH Commons Presentations
+permalink: /
 ---
 
 # SCHH Commons Presentations
